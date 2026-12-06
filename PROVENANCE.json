@@ -1,48 +1,48 @@
 {
   "schemaVersion": 1,
   "package": "swift-ai-gmicloud",
-  "version": "1.2.2",
-  "releaseID": "weekly-upstream-20261129",
+  "version": "1.3.0",
+  "releaseID": "weekly-upstream-20261206",
   "source": {
-    "commit": "7f1e3b6e828e63edba852168f3fbc7c2152de2ef",
-    "baseCommit": "7f1e3b6e828e63edba852168f3fbc7c2152de2ef",
+    "commit": "dc8154cc9d43964f83fbcb91c9378b3be992c0f9",
+    "baseCommit": "dc8154cc9d43964f83fbcb91c9378b3be992c0f9",
     "workingTree": false,
-    "inputsSHA256": "7b87daacc31cbe46864627971576e9bbc663756ee41617776d89e8f269e36151"
+    "inputsSHA256": "88a3578f186faee06c0e0a35568011f2f5dc3dace80922669b8772a51934a37a"
   },
   "dependencies": [
     {
       "package": "swift-ai-core",
-      "from": "1.2.0"
+      "from": "1.9.0"
     },
     {
       "package": "swift-ai-openai-compatible",
-      "from": "1.2.0"
+      "from": "1.4.0"
     }
   ],
   "changes": [
     {
-      "id": "weekly-upstream-20261129",
-      "notes": "Refresh the native request identity. Published runtime bundle differences are limited to the version stamp and package metadata. Declarations and exact test snapshots are unchanged. Reviewed npm @ai-sdk/gmicloud 3.0.66 to 3.0.68. Offline validation passed with 56 owning packages, 3839 reported owning tests, 1761 compatibility tests and 55 tooling tests. The source audit records matching-release changes and retained coverage gaps. Paid provider calls were skipped.",
-      "compatibility": "Source-compatible request identity refresh."
+      "id": "weekly-upstream-20261206",
+      "notes": "Expose the published model capability lookup and align the native npm request identity. Upstream evidence reviewed against @ai-sdk/gmicloud 3.0.73.",
+      "compatibility": "Additive Swift interfaces and model capabilities with a compatible dependency range. Minimums increase for swift-ai-core 1.2.0 to 1.9.0, swift-ai-openai-compatible 1.2.0 to 1.4.0."
     }
   ],
   "canonicalDirectory": "Packages/swift-ai-gmicloud",
   "upstream": [
     {
       "name": "@ai-sdk/gmicloud",
-      "reviewedVersion": "3.0.68",
+      "reviewedVersion": "3.0.73",
       "ledgerKind": "provider",
-      "evidence": "`AIProviders.gmiCloud`, `GMICloudProvider`, `OpenAICompatibleChatModel`, `GMICloudProviderTests.swift`; 2026-11-29 delta: Docs/Archive/WeeklyUpstreamAudit20261129.json",
+      "evidence": "`AIProviders.gmiCloud`, `GMICloudProvider`, `OpenAICompatibleChatModel`, `GMICloudProviderTests.swift`; 2026-12-06 delta: Docs/Archive/WeeklyUpstreamAudit20261206.json",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-JlbUyxtFTHPqjXYFV1Ufvyyv9k8OaMxhO/VwpiUwV7dOOm2bwtkQY6ahRqMiKIeV5AY6BJ/fjHfHgPxX0eGl/A==",
-      "sourceRef": "npm:@ai-sdk/gmicloud@3.0.68",
-      "testRef": "0411a13df36b20bf6c67c82c1056e99d0e48257b",
+      "archiveIntegrity": "sha512-vCK6S54eYxRN0viPGIEVlW+V4d9ZmzoG/o44XnpNYd+Ert8mco/GiN2U2t99R5tacCoDf2lIlNJbXWo+W6LQfw==",
+      "sourceRef": "npm:@ai-sdk/gmicloud@3.0.73",
+      "testRef": "768cd3ac4d4940cfe989a32d48dd3701d2ab835e",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "LanguageModelV4",
         "ProviderV4"
       ],
-      "contractReview": "2026-11-29 examined published source, wire and declaration changes against the exact release test files. See Docs/Archive/WeeklyUpstreamAudit20261129.json for translated cases, unchanged coverage and limits."
+      "contractReview": "Reviewed the published archive and the matching-release behavior delta. The referenced audit records current translations and retained historical coverage limits."
     }
   ],
   "note": "Independent port. Imported test refs and contract review gaps retain their original status; export is not new upstream parity proof.",
@@ -61,7 +61,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-gmicloud/Porting/map.json",
-      "sha256": "c3673361ce3b56b3af843d1df8e0b91429139f422e88ea70ff285628dd08d5d6"
+      "sha256": "66f689be9bd2c95ea94c8b246b86219480c5f8589f3ec9a62c82021524fc8492"
     },
     {
       "canonicalPath": "Packages/swift-ai-gmicloud/README.md",
@@ -69,11 +69,15 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-gmicloud/Sources/SwiftAIGMICloud/GMICloudProvider.swift",
-      "sha256": "17ac9f9ba2e6993465b62273e43790e2c19a20bf0cc5fee8c62d0e2b503d0750"
+      "sha256": "b9b1663156c0ac9933a7b1415e6caec878a455cf0760df1fa909c615c9061f5c"
     },
     {
       "canonicalPath": "Packages/swift-ai-gmicloud/Sources/SwiftAIGMICloud/GMICloudProviderSettings.swift",
       "sha256": "c1a4913bdf0eb41006c0ca4b402822ffc0f0f1523bc6ae73181943ec8a0903d1"
+    },
+    {
+      "canonicalPath": "Packages/swift-ai-gmicloud/Sources/SwiftAIGMICloud/PublishedModelCapabilities.swift",
+      "sha256": "7d15e40f199f147bb31e0e2a5f19ebd927a9ca12a9b761e1d96963d27cb950dc"
     },
     {
       "canonicalPath": "Packages/swift-ai-gmicloud/Tests/SwiftAIGMICloudTests/FixtureDownloadTransport.swift",
@@ -85,7 +89,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-gmicloud/Tests/SwiftAIGMICloudTests/GMICloudProviderTests.swift",
-      "sha256": "01d82e2c52198dbf563971d3e8571aa519ba3aba9bcf999f1a60cb73e193242d"
+      "sha256": "7033736ff29b8329dc29c6aa7f07d4a3bacc64de66a521aaae781caffe76fede"
     },
     {
       "canonicalPath": "Packages/swift-ai-gmicloud/Tests/SwiftAIGMICloudTests/TestSupport.swift",

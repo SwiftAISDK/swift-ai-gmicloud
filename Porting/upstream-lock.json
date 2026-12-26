@@ -3,19 +3,19 @@
   "packages": [
     {
       "name": "@ai-sdk/gmicloud",
-      "reviewedVersion": "3.0.78",
+      "reviewedVersion": "3.0.85",
       "ledgerKind": "provider",
-      "evidence": "`AIProviders.gmiCloud`, `GMICloudProvider`, `OpenAICompatibleChatModel`, `GMICloudProviderTests.swift`; 2026-12-13 delta: Docs/Archive/WeeklyUpstreamAudit20261213.json",
+      "evidence": "Packages/swift-ai-gmicloud/Porting/map.json and the package test suite. Matching-release comparison for 3.0.78 to 3.0.85.",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-mp+oTsjEKxZ4R10myX6LrgQokJo15O0uXuVBwaF19gfFlTxn0VbgunfpgnH/+W1w30l3bTPdkX6KLPsJX0CtgA==",
-      "sourceRef": "npm:@ai-sdk/gmicloud@3.0.78",
-      "testRef": "2c6308e770ace7cbce9d83e953e123571b5119ba",
+      "archiveIntegrity": "sha512-zFB3GVrwwIm62aB1YjznRLMkMUsnc9ZmCz68lDYRFqP9Aamxm6xf29VDq21ZVcxsG4RASDWhjRoetAc2Jkfk/w==",
+      "sourceRef": "npm:@ai-sdk/gmicloud@3.0.85",
+      "testRef": "a57710c493348f2f5f67140938910ea2d23fbfee",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "LanguageModelV4",
         "ProviderV4"
       ],
-      "contractReview": "Published JavaScript is identical after normalizing the package version. Refresh the @ai-sdk/gmicloud request identity to 3.0.78."
+      "contractReview": "Update the request identity. The published source behavior is unchanged. The bundle changes generated declarations and JavaScript formatting."
     }
   ]
 }
